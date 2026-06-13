@@ -1,0 +1,29 @@
+{
+  "breakdowns": [
+    {
+      "id": "50d3",
+      "busNumber": "D120",
+      "routeId": "20",
+      "location": "India gate",
+      "time": "2006-10-21T10:35",
+      "breakdownType": "Tyre Puncture",
+      "description": "Urgent!",
+      "createdAt": "2025-12-21T15:37:02.519Z"
+    }
+  ],
+  "crewReports": [],
+  "routes": [
+    {
+      "id": "1",
+      "name": "Central Delhi Depot"
+    },
+    {
+      "id": "2",
+      "name": "North Delhi Depot"
+    },
+    {
+      "id": "3",
+      "name": "South Delhi Depot"
+    }
+  ]
+}
